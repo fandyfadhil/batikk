@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Batik Indonesia</title>
+    <style>
+      /* Umum */
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #faf7f2;
+        color: #333;
+        line-height: 1.6;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: 'Georgia', serif;
+        color: #5a2e0c;
+      }
+
+      /* Header dan Nav */
+      header {
+        background: linear-gradient(135deg, #8b4513, #a0522d);
+        color: white;
+        text-align: center;
+        padding: 30px 15px;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+      }
+      nav {
+        background: #5a2e0c;
+        text-align: center;
+        padding: 10px;
+      }
+      nav a {
+        color: white;
+        margin: 0 20px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+      }
+      nav a:hover {
+        color: #ffd700;
+      }
+
+      /* Layout utama */
+      main {
+        display: flex;
+        padding: 20px;
+        max-width: 1200px;
+        margin: auto;
+        gap: 20px;
+      }
+      .content {
+        flex: 3;
+      }
+      .sidebar {
+        flex: 1;
+        background: #fff8f0;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Intro Tentang & Sejarah */
+      .intro {
+        margin-bottom: 30px;
+        padding: 20px;
+        background: linear-gradient(to right, #fff, #fbe9d7);
+        border-left: 6px solid #a0522d;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        animation: fadeIn 1.2s ease;
+      }
+      .intro h2 {
+        margin-top: 0;
+      }
+
+      /* Kartu Batik */
+      .batik-card {
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        margin-bottom: 20px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .batik-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+      }
+      .batik-card img {
+        max-width: 100%;
+        border-radius: 8px;
+        transition: transform 0.3s;
+      }
+      .batik-card:hover img {
+        transform: scale(1.05);
+      }
+      .batik-card h3 {
+        margin: 10px 0 5px;
+      }
+      .batik-card a {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 20px;
+        background: #8b4513;
+        color: white;
+        text-decoration: none;
+        border-radius: 25px;
+        font-weight: bold;
+        transition: background 0.3s, transform 0.3s;
+      }
+      .batik-card a:hover {
+        background: #d2691e;
+        transform: scale(1.05);
+      }
+
+      /* Bagian Kontak */
+      .contact {
+        text-align: center;
+        margin: 40px auto;
+        padding: 20px;
+        max-width: 800px;
+        background: #fff;
+        border-radius: 12px;
+        border: 1px solid #ddd;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        animation: fadeInUp 1s ease;
+      }
+      .contact h2 {
+        margin-top: 0;
+        color: #5a2e0c;
+      }
+      .contact p {
+        margin: 8px 0;
+        font-size: 17px;
+      }
+      .contact a {
+        color: #8b4513;
+        text-decoration: none;
+      }
+      .contact a:hover {
+        text-decoration: underline;
+      }
+
+      /* Footer */
+      footer {
+        background: #5a2e0c;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+      }
+
+      /* Animasi */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><h1>WEB BATIK INDONESIA</h1></header>
+
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="#galeri">Galeri Batik</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+
+    <main>
+      <div class="content">
+        <!-- Bagian Tentang & Sejarah Batik -->
+        <div class="intro">
+          <h2>Tentang Batik</h2>
+          <p>
+            Batik adalah kain bergambar yang dibuat dengan teknik perintang warna menggunakan malam (lilin). Batik Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda pada tahun 2009. Setiap daerah memiliki motif dan makna
+            filosofis tersendiri yang mencerminkan nilai kehidupan, doa, serta harapan masyarakatnya.
+          </p>
+
+          <h2>Sejarah Batik</h2>
+          <p>
+            Sejarah batik di Indonesia telah ada sejak zaman kerajaan. Awalnya batik digunakan terbatas untuk kalangan keraton sebagai simbol status sosial dan spiritual. Namun seiring waktu, batik menyebar ke masyarakat luas dan berkembang
+            menjadi berbagai corak sesuai daerah, seperti batik Parang dari Yogyakarta, Mega Mendung dari Cirebon, Sekar Jagad dari Solo, dan Kawung dari Jawa Tengah. Kini batik tidak hanya dipakai dalam upacara adat, tetapi juga menjadi
+            busana modern yang mendunia.
+          </p>
+        </div>
+
+        <!-- Galeri Batik -->
+        <div id="galeri" class="batik-card">
+          <img src="gambar/parang.png" alt="Batik Parang" />
+          <h3>Batik Parang</h3>
+          <p>Motif: Lereng miring berulang</p>
+          <a href="parang.html">Lihat Detail</a>
+        </div>
+
+        <div class="batik-card">
+          <img src="gambar/mega mendung.png" alt="Batik Mega Mendung" />
+          <h3>Batik Mega Mendung</h3>
+          <p>Motif: Awan bergelombang</p>
+          <a href="megamendung.html">Lihat Detail</a>
+        </div>
+
+        <div class="batik-card">
+          <img src="gambar/sekar jagad.png" alt="Batik Sekar Jagad" />
+          <h3>Batik Sekar Jagad</h3>
+          <p>Motif: Peta dunia bunga</p>
+          <a href="sekarjagad.html">Lihat Detail</a>
+        </div>
+
+        <div class="batik-card">
+          <img src="gambar/kawung.png" alt="Batik Kawung" />
+          <h3>Batik Kawung</h3>
+          <p>Motif: Bulatan mirip buah kawung</p>
+          <a href="kawung.html">Lihat Detail</a>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <h2>Info Singkat</h2>
+        <p>Batik adalah identitas budaya Indonesia yang kaya filosofi, diwariskan turun-temurun, dan kini menjadi mode dunia.</p>
+      </aside>
+    </main>
+
+    <!-- Bagian Kontak -->
+    <div id="kontak" class="contact">
+      <h2>Kontak</h2>
+      <p>📞 Nomor: <a href="tel:(0341)478195">(0341) 478195</a></p>
+      <p>📧 Email: <a href="mailto:info@smkn5malang.sch.id">info@smkn5malang.sch.id</a></p>
+    </div>
+
+    <footer><p>&copy; 2025 Web Batik Indonesia</p></footer>
+  </body>
+</html>
